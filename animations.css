@@ -16,19 +16,19 @@
 
 /* ─── ANIMACIÓN INICIAL DE PÁGINA ─── */
 .contenedor {
-  animation: fadeIn 0.8s ease-out forwards;
+  animation: fadeIn 0.6s ease-out forwards;
 }
 
 .perfil {
-  animation: slideInUp 0.8s ease-out 0.2s both;
+  animation: slideInUp 0.6s ease-out 0.1s both;
 }
 
 .foto-perfil {
-  animation: fadeIn 1s ease-out 0.4s both;
+  animation: fadeIn 0.8s ease-out 0.2s both;
 }
 
-h1, .perfil-info p {
-  animation: slideInUp 0.8s ease-out 0.6s both;
+.perfil-info p {
+  animation: slideInUp 0.6s ease-out 0.35s both;
 }
 
 /* ─── EFECTO TIPEO ─── */
@@ -52,8 +52,19 @@ h1, .perfil-info p {
 
 .typing-effect.animate {
   animation:
-    typing 2.8s steps(40, end) forwards,
+    typing 2.2s steps(32, end) forwards,
     blink 1s step-end infinite;
+}
+
+/* En tablet y móvil permitimos salto de línea limpio sin recorte */
+@media (max-width: 768px) {
+  .typing-effect,
+  .typing-effect.animate {
+    white-space: normal;
+    border-right: none;
+    width: auto;
+    animation: slideInUp 0.6s ease-out 0.2s both;
+  }
 }
 
 /* ─── FLOAT PARA REDES SOCIALES ─── */
@@ -82,11 +93,6 @@ h1, .perfil-info p {
   animation: glowing 1.5s infinite;
 }
 
-/* ─── PROGRESS BARS ─── */
-@keyframes progressFill {
-  from { width: 0%; }
-}
-
 /* ─── CONTADORES ─── */
 @keyframes countUp {
   from { opacity: 0; transform: translateY(10px); }
@@ -104,7 +110,7 @@ h1, .perfil-info p {
 
 /* ─── TEMA ─── */
 .theme-switch {
-  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 /* ─── TIMELINE DOTS ─── */
@@ -126,4 +132,25 @@ h1, .perfil-info p {
 .experiencia-item:hover {
   transform: translateY(-4px);
   box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+/* ─── ACCESIBILIDAD: MOVIMIENTO REDUCIDO ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .typing-effect {
+    width: auto;
+    border-right: none;
+    white-space: normal;
+  }
+
+  .scroll-animation {
+    opacity: 1;
+    transform: none;
+  }
 }
