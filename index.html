@@ -6,10 +6,10 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
-  <meta name="description" content="Currículum de Julián David Forero Hernández - Desarrollador IT con experiencia en PHP, JavaScript, MySQL, Excel Avanzado, Power BI y soporte técnico">
-  <meta name="theme-color" content="#3498db" />
-  <meta property="og:title" content="Julián Forero | Desarrollador IT" />
-  <meta property="og:description" content="Currículum profesional de Julián David Forero Hernández - Desarrollador IT, Programador Web, Soporte Técnico y Análisis de Datos con Excel &amp; Power BI." />
+  <meta name="description" content="Currículum y portafolio de Julián David Forero Hernández — Desarrollador IT, Programador Web, Soporte Técnico y Análisis de Datos con Excel & Power BI.">
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta property="og:title" content="Julián Forero | Desarrollador IT & Portafolio" />
+  <meta property="og:description" content="Desarrollador IT con experiencia en PHP, JavaScript, MySQL, soporte técnico empresarial, Excel Avanzado, Power BI y proyectos web en producción." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://julianf55.github.io/CV/" />
   <title>Julián Forero | Desarrollador IT</title>
@@ -18,14 +18,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
 
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="style.css?v=20261230.2" />
-  <link rel="stylesheet" href="animations.css?v=20261230.2" />
-  <link rel="icon" href="favicon.svg?v=20261230.2" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css?v=20261230.3" />
+  <link rel="stylesheet" href="animations.css?v=20261230.3" />
+  <link rel="icon" href="favicon.svg?v=20261230.3" type="image/svg+xml" />
 
   <script>
-    window.__CV_VERSION__ = '2026.12.30.2';
+    window.__CV_VERSION__ = '2026.12.30.3';
     (function () {
       try {
         var url = new URL(window.location.href);
@@ -45,37 +45,71 @@
   <!-- Barra de progreso de scroll -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
+  <!-- Navegación fija superior -->
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="navbar-inner">
+      <a href="#inicio" class="nav-brand">
+        <span class="nav-monogram">JF</span>
+        <span class="nav-name">Julián Forero</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" data-i18n="nav.profile">Perfil</a></li>
+        <li><a href="#habilidades" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="#formacion" data-i18n="nav.education">Formación</a></li>
+        <li><a href="#experiencia" data-i18n="nav.experience">Experiencia</a></li>
+        <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button type="button" class="lang-switch" id="lang-switch" title="Switch language / Cambiar idioma" aria-label="Cambiar idioma">
+          <i class="fas fa-globe" aria-hidden="true"></i>
+          <span id="lang-label">EN</span>
+        </button>
+        <button type="button" class="theme-switch" id="theme-switch" title="Cambiar tema" aria-label="Cambiar tema">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
   <div class="contenedor">
 
     <!-- HEADER / PERFIL -->
     <header class="perfil" id="inicio">
       <div class="foto-container">
-        <img src="imagenes/foto.png?v=20261230.2" alt="Foto de Julián Forero" class="foto-perfil" width="180" height="230" fetchpriority="high" decoding="async" />
+        <img src="imagenes/foto.png?v=20261230.3" alt="Foto de Julián David Forero Hernández" class="foto-perfil" width="180" height="230" fetchpriority="high" decoding="async" />
       </div>
 
       <div class="perfil-info">
-        <p class="perfil-saludo">¡Hola, soy</p>
-        <h1 class="typing-effect">Julián David Forero Hernández</h1>
+        <p class="perfil-saludo" data-i18n="hero.greeting">Hola, soy</p>
+        <h1 class="perfil-nombre">Julián David Forero Hernández</h1>
         <div class="perfil-titulo">
-          <span class="badge">Desarrollador IT</span>
-          <span class="badge">Programador Web</span>
-          <span class="badge">Soporte Técnico</span>
-          <span class="badge">Excel &amp; Power BI</span>
+          <span class="badge" data-i18n="hero.role1">Desarrollador IT</span>
+          <span class="badge" data-i18n="hero.role2">Programador Web</span>
+          <span class="badge" data-i18n="hero.role3">Soporte Técnico</span>
+          <span class="badge badge-accent">Excel &amp; Power BI</span>
         </div>
-        <p class="perfil-descripcion">
-          Técnico en programación de software con experiencia en desarrollo web, bases de datos y soporte técnico empresarial.
-          Proactivo, orientado a soluciones y con rápida capacidad de aprendizaje.
-          Busco crecer en el sector IT aportando creatividad, dedicación y soluciones eficientes.
+        <p class="perfil-descripcion" data-i18n="hero.bio">
+          Técnico en programación de software con experiencia en desarrollo web, bases de datos, soporte técnico empresarial y análisis de datos.
+          Proactivo, orientado a resultados y en constante evolución técnica. Combino experiencia corporativa con proyectos web propios en producción.
         </p>
         <div class="perfil-acciones">
-          <a href="#contacto" class="btn-contacto btn-glow">
-            <i class="fas fa-envelope" aria-hidden="true"></i> Contactar
+          <a href="certificados/CV.pdf?v=20261230.3" class="btn-primary" id="btn-descargar-cv" download="CV_Julian_Forero.pdf">
+            <i class="fas fa-download" aria-hidden="true"></i>
+            <span data-i18n="hero.downloadCv">Descargar CV</span>
           </a>
-          <a href="certificados/CV.pdf?v=20261230.2" class="btn-descargar btn-wave" id="btn-descargar-cv" download="CV_Julian_Forero.pdf">
-            <i class="fas fa-download" aria-hidden="true"></i> Descargar CV
+          <a href="https://wa.me/573007709585" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            <span>WhatsApp</span>
           </a>
-          <button type="button" class="theme-switch" id="theme-switch" title="Cambiar tema" aria-label="Cambiar tema">
-            <i class="fas fa-moon" aria-hidden="true"></i>
+          <button type="button" class="btn-secondary" id="btn-copiar-correo" data-email="julianforero55555@gmail.com">
+            <i class="fas fa-copy" aria-hidden="true"></i>
+            <span data-i18n="hero.copyEmail">Copiar correo</span>
           </button>
         </div>
       </div>
@@ -84,141 +118,278 @@
     <main>
 
       <!-- ESTADÍSTICAS -->
-      <section class="seccion stats-section scroll-animation" aria-label="Estadísticas">
+      <section class="seccion stats-section scroll-animation" aria-label="Indicadores principales">
         <div class="stats-container">
           <div class="stat-item">
             <span class="stat-number" data-target="6">0</span>
-            <span class="stat-label">Empresas</span>
+            <span class="stat-label" data-i18n="stats.companies">Empresas</span>
           </div>
           <div class="stat-item">
-            <span class="stat-number" data-target="7">0</span>
-            <span class="stat-label">Años de experiencia</span>
+            <span class="stat-number" data-target="7" data-suffix="+">0</span>
+            <span class="stat-label" data-i18n="stats.years">Años de experiencia</span>
           </div>
           <div class="stat-item">
-            <span class="stat-number" data-target="8">0</span>
-            <span class="stat-label">Tecnologías</span>
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label" data-i18n="stats.projects">Proyectos en vivo</span>
           </div>
           <div class="stat-item">
             <span class="stat-number" data-target="5">0</span>
-            <span class="stat-label">Certificados</span>
+            <span class="stat-label" data-i18n="stats.certs">Certificados académicos</span>
           </div>
         </div>
       </section>
 
       <!-- DATOS PERSONALES -->
       <section class="seccion datos-personales scroll-animation" aria-labelledby="datos-personales-titulo">
-        <h2 id="datos-personales-titulo"><i class="fas fa-user" aria-hidden="true"></i> Datos Personales</h2>
+        <h2 id="datos-personales-titulo"><i class="fas fa-id-card" aria-hidden="true"></i> <span data-i18n="personal.title">Información Personal</span></h2>
         <div class="tarjetas-container">
-          <div class="tarjeta-info">
-            <div class="tarjeta-icono"><i class="fas fa-calendar-alt" aria-hidden="true"></i></div>
-            <div class="tarjeta-contenido">
-              <h3>Fecha de nacimiento</h3>
-              <p>23 de junio de 1999 (<span id="edad-actual">27</span> años)</p>
-            </div>
-          </div>
           <div class="tarjeta-info">
             <div class="tarjeta-icono"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
             <div class="tarjeta-contenido">
-              <h3>Ubicación</h3>
+              <h3 data-i18n="personal.location">Ubicación</h3>
               <p>Bogotá, Colombia</p>
-            </div>
-          </div>
-          <div class="tarjeta-info">
-            <div class="tarjeta-icono"><i class="fas fa-phone" aria-hidden="true"></i></div>
-            <div class="tarjeta-contenido">
-              <h3>Teléfono</h3>
-              <p><a href="tel:3007709585">300 770 9585</a></p>
             </div>
           </div>
           <div class="tarjeta-info">
             <div class="tarjeta-icono"><i class="fas fa-envelope" aria-hidden="true"></i></div>
             <div class="tarjeta-contenido">
-              <h3>Correo electrónico</h3>
+              <h3 data-i18n="personal.email">Correo electrónico</h3>
               <p><a href="mailto:julianforero55555@gmail.com">julianforero55555@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="tarjeta-info">
+            <div class="tarjeta-icono"><i class="fas fa-phone" aria-hidden="true"></i></div>
+            <div class="tarjeta-contenido">
+              <h3 data-i18n="personal.phone">Teléfono / WhatsApp</h3>
+              <p><a href="tel:+573007709585">+57 300 770 9585</a></p>
+            </div>
+          </div>
+          <div class="tarjeta-info">
+            <div class="tarjeta-icono"><i class="fas fa-calendar-alt" aria-hidden="true"></i></div>
+            <div class="tarjeta-contenido">
+              <h3 data-i18n="personal.birth">Fecha de nacimiento</h3>
+              <p><span data-i18n="personal.birthDate">23 de junio de 1999</span> (<span id="edad-actual">27</span> <span data-i18n="personal.yearsOld">años</span>)</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- HABILIDADES -->
-      <section class="seccion habilidades scroll-animation" aria-labelledby="habilidades-titulo">
-        <h2 id="habilidades-titulo"><i class="fas fa-code" aria-hidden="true"></i> Habilidades Técnicas</h2>
-        <div class="grupo-imagenes">
+      <!-- HABILIDADES TÉCNICAS CATEGORIZADAS -->
+      <section class="seccion habilidades scroll-animation" id="habilidades" aria-labelledby="habilidades-titulo">
+        <h2 id="habilidades-titulo"><i class="fas fa-layer-group" aria-hidden="true"></i> <span data-i18n="skills.title">Habilidades Técnicas</span></h2>
 
-          <figure class="icono" data-skill="HTML">
-            <div class="icono-wrapper">
-              <img src="imagenes/HTML5.png?v=20261230.2" alt="HTML5" class="zoom-hover" width="100" height="100" loading="lazy" decoding="async" />
+        <div class="skills-categories">
+          <!-- Categoría 1: Desarrollo Web -->
+          <article class="skill-category">
+            <div class="skill-category-header">
+              <i class="fas fa-code" aria-hidden="true"></i>
+              <h3 data-i18n="skills.catWeb">Desarrollo Web</h3>
             </div>
-            <figcaption>HTML</figcaption>
-          </figure>
+            <div class="skill-icons-row">
+              <figure class="icono">
+                <img src="imagenes/HTML5.png?v=20261230.3" alt="HTML5" width="64" height="64" loading="lazy" decoding="async" />
+                <figcaption>HTML5</figcaption>
+              </figure>
+              <figure class="icono">
+                <img src="imagenes/Css.png?v=20261230.3" alt="CSS3" width="64" height="64" loading="lazy" decoding="async" />
+                <figcaption>CSS3</figcaption>
+              </figure>
+              <figure class="icono">
+                <img src="imagenes/JavaScript.png?v=20261230.3" alt="JavaScript" width="64" height="64" loading="lazy" decoding="async" />
+                <figcaption>JavaScript</figcaption>
+              </figure>
+            </div>
+            <div class="chips-container">
+              <span class="chip">Responsive Design</span>
+              <span class="chip">SPA / PWA</span>
+              <span class="chip">ES Modules</span>
+              <span class="chip">SEO</span>
+            </div>
+          </article>
 
-          <figure class="icono" data-skill="CSS">
-            <div class="icono-wrapper">
-              <img src="imagenes/Css.png?v=20261230.2" alt="CSS3" class="zoom-hover" width="100" height="100" loading="lazy" decoding="async" />
+          <!-- Categoría 2: Backend y Bases de Datos -->
+          <article class="skill-category">
+            <div class="skill-category-header">
+              <i class="fas fa-database" aria-hidden="true"></i>
+              <h3 data-i18n="skills.catBackend">Backend y Bases de Datos</h3>
             </div>
-            <figcaption>CSS</figcaption>
-          </figure>
+            <div class="skill-icons-row">
+              <figure class="icono">
+                <img src="imagenes/PHP.png?v=20261230.3" alt="PHP" width="64" height="64" loading="lazy" decoding="async" />
+                <figcaption>PHP</figcaption>
+              </figure>
+              <figure class="icono">
+                <img src="imagenes/Python.png?v=20261230.3" alt="Python" width="64" height="64" loading="lazy" decoding="async" />
+                <figcaption>Python</figcaption>
+              </figure>
+              <figure class="icono">
+                <img src="imagenes/MySQL.png?v=20261230.3" alt="MySQL" width="64" height="64" loading="lazy" decoding="async" />
+                <figcaption>MySQL</figcaption>
+              </figure>
+            </div>
+            <div class="chips-container">
+              <span class="chip">SQL</span>
+              <span class="chip">Debugging</span>
+              <span class="chip">XML</span>
+              <span class="chip">QA / UAT</span>
+            </div>
+          </article>
 
-          <figure class="icono" data-skill="JavaScript">
-            <div class="icono-wrapper">
-              <img src="imagenes/JavaScript.png?v=20261230.2" alt="JavaScript" class="zoom-hover" width="100" height="100" loading="lazy" decoding="async" />
+          <!-- Categoría 3: Datos y Ofimática -->
+          <article class="skill-category">
+            <div class="skill-category-header">
+              <i class="fas fa-chart-line" aria-hidden="true"></i>
+              <h3 data-i18n="skills.catData">Datos y Productividad</h3>
             </div>
-            <figcaption>JavaScript</figcaption>
-          </figure>
+            <div class="skill-icons-row">
+              <figure class="icono">
+                <img src="imagenes/Herramientas-ofimaticas.png?v=20261230.3" alt="Ofimática, Excel Avanzado y Power BI" width="64" height="64" loading="lazy" decoding="async" />
+                <figcaption>Excel &amp; Power BI</figcaption>
+              </figure>
+            </div>
+            <div class="chips-container">
+              <span class="chip" data-i18n="skills.excelAdv">Excel Avanzado</span>
+              <span class="chip">Power BI</span>
+              <span class="chip" data-i18n="skills.dataAnalysis">Análisis de Datos</span>
+              <span class="chip" data-i18n="skills.office">Suite Ofimática</span>
+            </div>
+          </article>
 
-          <figure class="icono" data-skill="PHP">
-            <div class="icono-wrapper">
-              <img src="imagenes/PHP.png?v=20261230.2" alt="PHP" class="zoom-hover" width="100" height="100" loading="lazy" decoding="async" />
+          <!-- Categoría 4: Herramientas e Idiomas -->
+          <article class="skill-category">
+            <div class="skill-category-header">
+              <i class="fas fa-tools" aria-hidden="true"></i>
+              <h3 data-i18n="skills.catTools">Herramientas e Idiomas</h3>
             </div>
-            <figcaption>PHP</figcaption>
-          </figure>
+            <div class="skill-icons-row">
+              <figure class="icono">
+                <img src="imagenes/Git.png?v=20261230.3" alt="Git y Bitbucket" width="64" height="64" loading="lazy" decoding="async" />
+                <figcaption>Git / Bitbucket</figcaption>
+              </figure>
+            </div>
+            <div class="chips-container">
+              <span class="chip">GitHub Pages</span>
+              <span class="chip">Firebase Hosting</span>
+              <span class="chip" data-i18n="skills.support">Soporte Técnico N1</span>
+              <span class="chip" data-i18n="skills.english">Inglés B1</span>
+            </div>
+          </article>
+        </div>
+      </section>
 
-          <figure class="icono" data-skill="Python">
-            <div class="icono-wrapper">
-              <img src="imagenes/Python.png?v=20261230.2" alt="Python" class="zoom-hover" width="100" height="100" loading="lazy" decoding="async" />
-            </div>
-            <figcaption>Python</figcaption>
-          </figure>
+      <!-- PROYECTOS Y EMPRENDIMIENTO -->
+      <section class="seccion proyectos scroll-animation" id="proyectos" aria-labelledby="proyectos-titulo">
+        <h2 id="proyectos-titulo"><i class="fas fa-rocket" aria-hidden="true"></i> <span data-i18n="projects.title">Proyectos y Emprendimiento</span></h2>
 
-          <figure class="icono" data-skill="MySQL">
-            <div class="icono-wrapper">
-              <img src="imagenes/MySQL.png?v=20261230.2" alt="MySQL" class="zoom-hover" width="100" height="100" loading="lazy" decoding="async" />
-            </div>
-            <figcaption>MySQL</figcaption>
-          </figure>
+        <div class="proyectos-grid">
 
-          <figure class="icono" data-skill="Git">
-            <div class="icono-wrapper">
-              <img src="imagenes/Git.png?v=20261230.2" alt="Git / Bitbucket" class="zoom-hover" width="100" height="100" loading="lazy" decoding="async" />
+          <!-- Proyecto 1: Emprendimiento JuliFor3D -->
+          <article class="tarjeta proyecto-card proyecto-destacado">
+            <div class="proyecto-top">
+              <div class="proyecto-icon proyecto-icon-3d">
+                <i class="fas fa-cubes" aria-hidden="true"></i>
+              </div>
+              <span class="proyecto-badge proyecto-badge-emprendimiento" data-i18n="projects.p1.tag">Emprendimiento propio</span>
             </div>
-            <figcaption>Git / Bitbucket</figcaption>
-          </figure>
+            <h3>JuliFor3D — Impresión 3D Multicolor</h3>
+            <p class="proyecto-desc" data-i18n="projects.p1.desc">
+              Emprendimiento personal y catálogo web tipo PWA enfocado en figuras coleccionables, cuadros 3D, juguetes sensoriales y detalles personalizados en PLA y PETG en Bogotá, con SEO estructurado y experiencia mobile-first.
+            </p>
+            <div class="chips-container">
+              <span class="chip">Firebase Hosting</span>
+              <span class="chip">PWA</span>
+              <span class="chip">HTML5 / CSS3 / JS</span>
+              <span class="chip">SEO</span>
+              <span class="chip" data-i18n="projects.p1.chip">E-commerce / Catálogo</span>
+            </div>
+            <div class="proyecto-actions">
+              <a href="https://julifor3d.web.app" target="_blank" rel="noopener noreferrer" class="btn-proyecto-primary">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                <span data-i18n="projects.visit">Visitar sitio</span>
+              </a>
+            </div>
+          </article>
 
-          <figure class="icono" data-skill="Ofimática">
-            <div class="icono-wrapper">
-              <img src="imagenes/Herramientas-ofimaticas.png?v=20261230.2" alt="Ofimática, Excel Avanzado y Power BI" class="zoom-hover" width="100" height="100" loading="lazy" decoding="async" />
+          <!-- Proyecto 2: Cógeme el paso -->
+          <article class="tarjeta proyecto-card">
+            <div class="proyecto-top">
+              <div class="proyecto-icon proyecto-icon-time">
+                <i class="fas fa-stopwatch" aria-hidden="true"></i>
+              </div>
+              <span class="proyecto-badge" data-i18n="projects.p2.tag">Página / Web App</span>
             </div>
-            <figcaption>Ofimática,<br>Excel &amp; Power BI</figcaption>
-          </figure>
+            <h3>Cógeme el paso — Gestión del Tiempo</h3>
+            <p class="proyecto-desc" data-i18n="projects.p2.desc">
+              Aplicación web interactiva para organizar tareas, metas y productividad diaria con cronómetro/Pomodoro, temas visuales personalizables y tutorial guiado paso a paso.
+            </p>
+            <div class="chips-container">
+              <span class="chip">JavaScript</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">Pomodoro</span>
+              <span class="chip">GitHub Pages</span>
+            </div>
+            <div class="proyecto-actions">
+              <a href="https://julianf55.github.io/cogeme-el-paso/" target="_blank" rel="noopener noreferrer" class="btn-proyecto-primary">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                <span data-i18n="projects.demo">Abrir app</span>
+              </a>
+              <a href="https://github.com/JULIANF55/cogeme-el-paso" target="_blank" rel="noopener noreferrer" class="btn-proyecto-ghost">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span data-i18n="projects.code">Código</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: JFinanzas / Control de Gastos -->
+          <article class="tarjeta proyecto-card">
+            <div class="proyecto-top">
+              <div class="proyecto-icon proyecto-icon-finance">
+                <i class="fas fa-wallet" aria-hidden="true"></i>
+              </div>
+              <span class="proyecto-badge" data-i18n="projects.p3.tag">Aplicación Web</span>
+            </div>
+            <h3>JFinanzas — Control de Gastos</h3>
+            <p class="proyecto-desc" data-i18n="projects.p3.desc">
+              Aplicación web tipo app móvil (SPA) diseñada para registrar y controlar finanzas personales e ingresos/gastos, con navegación inferior, temas claro/oscuro y arquitectura modular.
+            </p>
+            <div class="chips-container">
+              <span class="chip">JS ES Modules</span>
+              <span class="chip">SPA</span>
+              <span class="chip">Mobile-First</span>
+              <span class="chip" data-i18n="projects.p3.chip">Finanzas</span>
+              <span class="chip">GitHub Pages</span>
+            </div>
+            <div class="proyecto-actions">
+              <a href="https://julianf55.github.io/control_gastos/" target="_blank" rel="noopener noreferrer" class="btn-proyecto-primary">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                <span data-i18n="projects.demo">Abrir app</span>
+              </a>
+              <a href="https://github.com/JULIANF55/control_gastos" target="_blank" rel="noopener noreferrer" class="btn-proyecto-ghost">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span data-i18n="projects.code">Código</span>
+              </a>
+            </div>
+          </article>
 
         </div>
       </section>
 
       <!-- FORMACIÓN ACADÉMICA -->
-      <section class="seccion formacion scroll-animation" aria-labelledby="formacion-titulo">
-        <h2 id="formacion-titulo"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Formación Académica</h2>
+      <section class="seccion formacion scroll-animation" id="formacion" aria-labelledby="formacion-titulo">
+        <h2 id="formacion-titulo"><i class="fas fa-graduation-cap" aria-hidden="true"></i> <span data-i18n="education.title">Formación Académica</span></h2>
         <div class="timeline">
 
           <article class="tarjeta timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-date"><span>2026</span></div>
             <div class="timeline-content">
-              <h3>Excel Avanzado y Fundamentos de Power BI <span class="badge-actual">Nuevo</span></h3>
-              <p><strong>Enfoque:</strong> Análisis de Datos Empresariales (48 horas)</p>
-              <p><strong>Institución:</strong> TEC Alianza — Colsubsidio</p>
-              <p><strong>Estado:</strong> Finalizado · Octubre 2026</p>
-              <button type="button" class="btn-certificado btn-glow" data-certificado="certificados/excel-powerbi.pdf?v=20261230.2">
-                <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Excel Avanzado y Fundamentos de Power BI</span>
+              <h3><span data-i18n="edu.excel.title">Excel Avanzado y Fundamentos de Power BI</span> <span class="badge-actual" data-i18n="badge.new">Nuevo</span></h3>
+              <p><strong data-i18n="edu.focus">Enfoque:</strong> <span data-i18n="edu.excel.focus">Análisis de Datos Empresariales (48 horas)</span></p>
+              <p><strong data-i18n="edu.institution">Institución:</strong> TEC Alianza — Colsubsidio</p>
+              <p><strong data-i18n="edu.status">Estado:</strong> <span data-i18n="edu.excel.status">Finalizado · Octubre 2026</span></p>
+              <button type="button" class="btn-certificado" data-certificado="certificados/excel-powerbi.pdf?v=20261230.3">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Excel Avanzado y Fundamentos de Power BI</span>
               </button>
             </div>
           </article>
@@ -227,11 +398,11 @@
             <div class="timeline-dot"></div>
             <div class="timeline-date"><span>2025</span></div>
             <div class="timeline-content">
-              <h3>Técnico en Programación de Software</h3>
-              <p><strong>Institución:</strong> SENA — Servicio Nacional de Aprendizaje</p>
-              <p><strong>Estado:</strong> Finalizado</p>
-              <button type="button" class="btn-certificado btn-glow" data-certificado="certificados/tecnico-programacion.pdf?v=20261230.2">
-                <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Técnico en programación</span>
+              <h3 data-i18n="edu.senaDev.title">Técnico en Programación de Software</h3>
+              <p><strong data-i18n="edu.institution">Institución:</strong> SENA — Servicio Nacional de Aprendizaje</p>
+              <p><strong data-i18n="edu.status">Estado:</strong> <span data-i18n="edu.completed">Finalizado</span></p>
+              <button type="button" class="btn-certificado" data-certificado="certificados/tecnico-programacion.pdf?v=20261230.3">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Técnico en programación</span>
               </button>
             </div>
           </article>
@@ -240,11 +411,11 @@
             <div class="timeline-dot"></div>
             <div class="timeline-date"><span>2021</span></div>
             <div class="timeline-content">
-              <h3>Inglés B1</h3>
-              <p><strong>Institución:</strong> Smart Academia de Idiomas</p>
-              <p><strong>Estado:</strong> Finalizado</p>
-              <button type="button" class="btn-certificado" data-certificado="certificados/Smart.pdf?v=20261230.2">
-                <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Inglés B1</span>
+              <h3 data-i18n="edu.english.title">Inglés B1</h3>
+              <p><strong data-i18n="edu.institution">Institución:</strong> Smart Academia de Idiomas</p>
+              <p><strong data-i18n="edu.status">Estado:</strong> <span data-i18n="edu.completed">Finalizado</span></p>
+              <button type="button" class="btn-certificado" data-certificado="certificados/Smart.pdf?v=20261230.3">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Inglés B1</span>
               </button>
             </div>
           </article>
@@ -253,11 +424,11 @@
             <div class="timeline-dot"></div>
             <div class="timeline-date"><span>2016</span></div>
             <div class="timeline-content">
-              <h3>Técnico en Asistencia Administrativa</h3>
-              <p><strong>Institución:</strong> SENA — Servicio Nacional de Aprendizaje</p>
-              <p><strong>Estado:</strong> Finalizado</p>
-              <button type="button" class="btn-certificado" data-certificado="certificados/tecnico-administrativo.pdf?v=20261230.2">
-                <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Técnico en asistencia administrativa</span>
+              <h3 data-i18n="edu.senaAdmin.title">Técnico en Asistencia Administrativa</h3>
+              <p><strong data-i18n="edu.institution">Institución:</strong> SENA — Servicio Nacional de Aprendizaje</p>
+              <p><strong data-i18n="edu.status">Estado:</strong> <span data-i18n="edu.completed">Finalizado</span></p>
+              <button type="button" class="btn-certificado" data-certificado="certificados/tecnico-administrativo.pdf?v=20261230.3">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Técnico en asistencia administrativa</span>
               </button>
             </div>
           </article>
@@ -266,11 +437,11 @@
             <div class="timeline-dot"></div>
             <div class="timeline-date"><span>2016</span></div>
             <div class="timeline-content">
-              <h3>Bachillerato Académico</h3>
-              <p><strong>Institución:</strong> I.E.D. Aquileo Parra</p>
-              <p><strong>Estado:</strong> Finalizado</p>
-              <button type="button" class="btn-certificado" data-certificado="certificados/bachillerato.pdf?v=20261230.2">
-                <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Bachillerato</span>
+              <h3 data-i18n="edu.highschool.title">Bachillerato Académico</h3>
+              <p><strong data-i18n="edu.institution">Institución:</strong> I.E.D. Aquileo Parra</p>
+              <p><strong data-i18n="edu.status">Estado:</strong> <span data-i18n="edu.completed">Finalizado</span></p>
+              <button type="button" class="btn-certificado" data-certificado="certificados/bachillerato.pdf?v=20261230.3">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Bachillerato</span>
               </button>
             </div>
           </article>
@@ -279,17 +450,25 @@
       </section>
 
       <!-- EXPERIENCIA LABORAL -->
-      <section class="seccion experiencia scroll-animation" aria-labelledby="experiencia-titulo">
-        <h2 id="experiencia-titulo"><i class="fas fa-briefcase" aria-hidden="true"></i> Experiencia Laboral</h2>
+      <section class="seccion experiencia scroll-animation" id="experiencia" aria-labelledby="experiencia-titulo">
+        <div class="section-header-row">
+          <h2 id="experiencia-titulo"><i class="fas fa-briefcase" aria-hidden="true"></i> <span data-i18n="exp.title">Experiencia Laboral</span></h2>
+          <div class="filter-group" role="group" aria-label="Filtrar experiencia">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="exp.filterAll">Todas</button>
+            <button type="button" class="filter-btn" data-filter="tech" data-i18n="exp.filterTech">IT y Técnico</button>
+            <button type="button" class="filter-btn" data-filter="service" data-i18n="exp.filterService">Servicio y Comercial</button>
+          </div>
+        </div>
+
         <div class="experiencia-container">
 
-          <!-- CEVA - más reciente primero -->
-          <article class="tarjeta experiencia-item experiencia-actual">
+          <!-- CEVA - más reciente primero (fechas sincronizadas con certificado oficial) -->
+          <article class="tarjeta experiencia-item experiencia-actual" data-category="tech">
             <div class="experiencia-header">
               <div class="experiencia-empresa">CEVA Freight Management de Colombia S.A.S.</div>
-              <div class="experiencia-periodo">Nov 2024 – May 2025</div>
+              <div class="experiencia-periodo" data-i18n="exp.ceva.period">May 2025 – May 2026 · 1 año</div>
             </div>
-            <h3>Aprendiz IT <span class="badge-actual">Más reciente</span></h3>
+            <h3><span data-i18n="exp.ceva.role">Aprendiz IT</span> <span class="badge-actual" data-i18n="badge.latest">Más reciente</span></h3>
             <div class="chips-container">
               <span class="chip">PHP</span>
               <span class="chip">JavaScript</span>
@@ -299,161 +478,172 @@
               <span class="chip">XML</span>
             </div>
             <ul>
-              <li>Soporte técnico de primer nivel en aplicativos empresariales y procesos de facturación.</li>
-              <li>Análisis y seguimiento del funcionamiento de módulos del sistema CIMA Web.</li>
-              <li>Desarrollo, ajuste y corrección de funcionalidades en PHP y JavaScript.</li>
-              <li>Identificación y solución de errores (debugging) en el software.</li>
-              <li>Creación, modificación y consulta de bases de datos MySQL mediante SQL.</li>
-              <li>Ejecución de pruebas funcionales en entornos de pruebas, local y producción.</li>
-              <li>Elaboración de manuales técnicos, funcionales y de usuario.</li>
-              <li>Control de versiones con Bitbucket y automatización de procesos internos.</li>
-              <li>Integración y validación de información mediante archivos XML.</li>
+              <li data-i18n="exp.ceva.b1">Soporte técnico de primer nivel en aplicativos empresariales y procesos de facturación.</li>
+              <li data-i18n="exp.ceva.b2">Análisis y seguimiento del funcionamiento de módulos del sistema CIMA Web.</li>
+              <li data-i18n="exp.ceva.b3">Desarrollo, ajuste y corrección de funcionalidades en PHP y JavaScript.</li>
+              <li data-i18n="exp.ceva.b4">Identificación y solución de errores (debugging) en el software.</li>
+              <li data-i18n="exp.ceva.b5">Creación, modificación y consulta de bases de datos MySQL mediante SQL.</li>
+              <li data-i18n="exp.ceva.b6">Ejecución de pruebas funcionales en entornos de pruebas, local y producción.</li>
+              <li data-i18n="exp.ceva.b7">Elaboración de manuales técnicos, funcionales y de usuario.</li>
+              <li data-i18n="exp.ceva.b8">Control de versiones con Bitbucket y automatización de procesos internos.</li>
+              <li data-i18n="exp.ceva.b9">Integración y validación de información mediante archivos XML.</li>
             </ul>
-            <button type="button" class="btn-certificado" data-certificado="certificados/ceva.pdf?v=20261230.2">
-              <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Aprendiz IT en CEVA</span>
+            <button type="button" class="btn-certificado" data-certificado="certificados/ceva.pdf?v=20261230.3">
+              <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Aprendiz IT en CEVA</span>
             </button>
           </article>
 
           <!-- MILLENIUM -->
-          <article class="tarjeta experiencia-item">
+          <article class="tarjeta experiencia-item" data-category="service">
             <div class="experiencia-header">
               <div class="experiencia-empresa">MILLENIUM BPO S.A.</div>
-              <div class="experiencia-periodo">Feb 2024 – Oct 2025 · 20 meses</div>
+              <div class="experiencia-periodo" data-i18n="exp.millenium.period">Feb 2024 – Oct 2025 · 20 meses</div>
             </div>
-            <h3>Agente de Líneas Informativas</h3>
+            <h3 data-i18n="exp.millenium.role">Agente de Líneas Informativas</h3>
             <div class="chips-container">
-              <span class="chip">Atención al cliente</span>
+              <span class="chip" data-i18n="chip.customerService">Atención al cliente</span>
               <span class="chip">Compensar</span>
               <span class="chip">Chat</span>
             </div>
             <ul>
-              <li>Atención al cliente para la campaña <strong>Compensar Web Center</strong>.</li>
-              <li>Asesoría en recreación, educación y deporte dentro del portafolio Compensar.</li>
-              <li>Acompañamiento y soporte al usuario mediante chat en tiempo real.</li>
-              <li>Gestión de solicitudes, consultas y orientación sobre productos y servicios.</li>
+              <li data-i18n="exp.millenium.b1">Atención al cliente para la campaña Compensar Web Center.</li>
+              <li data-i18n="exp.millenium.b2">Asesoría en recreación, educación y deporte dentro del portafolio Compensar.</li>
+              <li data-i18n="exp.millenium.b3">Acompañamiento y soporte al usuario mediante chat en tiempo real.</li>
+              <li data-i18n="exp.millenium.b4">Gestión de solicitudes, consultas y orientación sobre productos y servicios.</li>
             </ul>
-            <button type="button" class="btn-certificado" data-certificado="certificados/millenium.pdf?v=20261230.2">
-              <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Agente en MILLENIUM BPO</span>
+            <button type="button" class="btn-certificado" data-certificado="certificados/millenium.pdf?v=20261230.3">
+              <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Agente en MILLENIUM BPO</span>
             </button>
           </article>
 
           <!-- GETCOM -->
-          <article class="tarjeta experiencia-item">
+          <article class="tarjeta experiencia-item" data-category="service">
             <div class="experiencia-header">
               <div class="experiencia-empresa">GETCOM Servicios S.A.S.</div>
-              <div class="experiencia-periodo">Dic 2022 – Dic 2023 · 1 año</div>
+              <div class="experiencia-periodo" data-i18n="exp.getcom.period">Dic 2022 – Dic 2023 · 1 año</div>
             </div>
-            <h3>Asesor SAC</h3>
+            <h3 data-i18n="exp.getcom.role">Asesor SAC</h3>
             <div class="chips-container">
-              <span class="chip">Soporte técnico</span>
+              <span class="chip" data-i18n="chip.techSupport">Soporte técnico</span>
               <span class="chip">DiDi Food</span>
-              <span class="chip">Atención telefónica</span>
+              <span class="chip" data-i18n="chip.phoneSupport">Atención telefónica</span>
             </div>
             <ul>
-              <li>Soporte y atención al cliente para la campaña <strong>DiDi Food</strong>.</li>
-              <li>Gestión de incidencias y consultas de clientes y conductores vía telefónica y chat.</li>
-              <li>Resolución de problemas operativos relacionados con la aplicación.</li>
+              <li data-i18n="exp.getcom.b1">Soporte y atención al cliente para la campaña DiDi Food.</li>
+              <li data-i18n="exp.getcom.b2">Gestión de incidencias y consultas de clientes y conductores vía telefónica y chat.</li>
+              <li data-i18n="exp.getcom.b3">Resolución de problemas operativos relacionados con la aplicación.</li>
             </ul>
-            <button type="button" class="btn-certificado" data-certificado="certificados/getcom.pdf?v=20261230.2">
-              <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Asesor SAC en GETCOM</span>
+            <button type="button" class="btn-certificado" data-certificado="certificados/getcom.pdf?v=20261230.3">
+              <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Asesor SAC en GETCOM</span>
             </button>
           </article>
 
           <!-- COLOMBIA ESL -->
-          <article class="tarjeta experiencia-item">
+          <article class="tarjeta experiencia-item" data-category="service">
             <div class="experiencia-header">
               <div class="experiencia-empresa">Colombia ESL S.A.S.</div>
-              <div class="experiencia-periodo">Abr 2021 – Sep 2021 · 5 meses</div>
+              <div class="experiencia-periodo" data-i18n="exp.esl.period">Abr 2021 – Sep 2021 · 5 meses</div>
             </div>
-            <h3>Asesor de Ventas</h3>
+            <h3 data-i18n="exp.esl.role">Asesor de Ventas</h3>
             <div class="chips-container">
-              <span class="chip">Ventas</span>
+              <span class="chip" data-i18n="chip.sales">Ventas</span>
               <span class="chip">Open English</span>
-              <span class="chip">Atención al cliente</span>
+              <span class="chip" data-i18n="chip.customerService">Atención al cliente</span>
             </div>
             <ul>
-              <li>Venta de cursos de inglés para la campaña <strong>Open English</strong>.</li>
-              <li>Asesoría personalizada a clientes potenciales sobre planes y beneficios.</li>
-              <li>Gestión de cartera de prospectos y seguimiento comercial.</li>
+              <li data-i18n="exp.esl.b1">Venta de cursos de inglés para la campaña Open English.</li>
+              <li data-i18n="exp.esl.b2">Asesoría personalizada a clientes potenciales sobre planes y beneficios.</li>
+              <li data-i18n="exp.esl.b3">Gestión de cartera de prospectos y seguimiento comercial.</li>
             </ul>
-            <button type="button" class="btn-certificado" data-certificado="certificados/colombia-esl.pdf?v=20261230.2">
-              <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Asesor de Ventas en Colombia ESL</span>
+            <button type="button" class="btn-certificado" data-certificado="certificados/colombia-esl.pdf?v=20261230.3">
+              <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Asesor de Ventas en Colombia ESL</span>
             </button>
           </article>
 
           <!-- GNP -->
-          <article class="tarjeta experiencia-item">
+          <article class="tarjeta experiencia-item" data-category="service">
             <div class="experiencia-header">
               <div class="experiencia-empresa">GNP — Grupo Nacional de Proyectos</div>
-              <div class="experiencia-periodo">Sep 2019 – Sep 2020 · 1 año</div>
+              <div class="experiencia-periodo" data-i18n="exp.gnp.period">Sep 2019 – Sep 2020 · 1 año</div>
             </div>
-            <h3>Agente Call Center</h3>
+            <h3 data-i18n="exp.gnp.role">Agente Call Center</h3>
             <div class="chips-container">
               <span class="chip">Call center</span>
               <span class="chip">Claro Móvil</span>
-              <span class="chip">Ventas</span>
+              <span class="chip" data-i18n="chip.sales">Ventas</span>
             </div>
             <ul>
-              <li>Venta de planes de celular para la campaña <strong>Claro Móvil</strong>.</li>
-              <li>Atención telefónica a clientes, manejo de objeciones y cierre de ventas.</li>
-              <li>Cumplimiento de métricas y objetivos de ventas mensuales.</li>
+              <li data-i18n="exp.gnp.b1">Venta de planes de celular para la campaña Claro Móvil.</li>
+              <li data-i18n="exp.gnp.b2">Atención telefónica a clientes, manejo de objeciones y cierre de ventas.</li>
+              <li data-i18n="exp.gnp.b3">Cumplimiento de métricas y objetivos de ventas mensuales.</li>
             </ul>
-            <button type="button" class="btn-certificado" data-certificado="certificados/gnp.pdf?v=20261230.2">
-              <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Agente Call Center en GNP</span>
+            <button type="button" class="btn-certificado" data-certificado="certificados/gnp.pdf?v=20261230.3">
+              <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Agente Call Center en GNP</span>
             </button>
           </article>
 
           <!-- SERMAR -->
-          <article class="tarjeta experiencia-item">
+          <article class="tarjeta experiencia-item" data-category="tech">
             <div class="experiencia-header">
               <div class="experiencia-empresa">Sermar LTDA</div>
-              <div class="experiencia-periodo">Jul 2018 – Ene 2019 · 6 meses</div>
+              <div class="experiencia-periodo" data-i18n="exp.sermar.period">Jul 2018 – Ene 2019 · 6 meses</div>
             </div>
-            <h3>Técnico de Puertas Eléctricas</h3>
+            <h3 data-i18n="exp.sermar.role">Técnico de Puertas Eléctricas</h3>
             <div class="chips-container">
-              <span class="chip">Instalación</span>
-              <span class="chip">Mantenimiento</span>
-              <span class="chip">Automatización</span>
-              <span class="chip">Alarmas</span>
+              <span class="chip" data-i18n="chip.install">Instalación</span>
+              <span class="chip" data-i18n="chip.maint">Mantenimiento</span>
+              <span class="chip" data-i18n="chip.auto">Automatización</span>
+              <span class="chip" data-i18n="chip.alarms">Alarmas</span>
             </div>
             <ul>
-              <li>Instalación y mantenimiento de puertas eléctricas automáticas.</li>
-              <li>Fabricación parcial: pulido, pintura y ensamble de estructuras metálicas.</li>
-              <li>Configuración de mecanismos de apertura y cierre remoto.</li>
-              <li>Instalación de sistemas de alarma de seguridad perimetral eléctrica.</li>
+              <li data-i18n="exp.sermar.b1">Instalación y mantenimiento de puertas eléctricas automáticas.</li>
+              <li data-i18n="exp.sermar.b2">Fabricación parcial: pulido, pintura y ensamble de estructuras metálicas.</li>
+              <li data-i18n="exp.sermar.b3">Configuración de mecanismos de apertura y cierre remoto.</li>
+              <li data-i18n="exp.sermar.b4">Instalación de sistemas de alarma de seguridad perimetral eléctrica.</li>
             </ul>
-            <button type="button" class="btn-certificado" data-certificado="certificados/sermar.pdf?v=20261230.2">
-              <i class="fas fa-file-pdf" aria-hidden="true"></i> Ver Certificado <span class="sr-only">de Técnico en Sermar</span>
+            <button type="button" class="btn-certificado" data-certificado="certificados/sermar.pdf?v=20261230.3">
+              <i class="fas fa-file-pdf" aria-hidden="true"></i> <span data-i18n="btn.cert">Ver Certificado</span> <span class="sr-only">de Técnico en Sermar</span>
             </button>
           </article>
 
         </div>
       </section>
 
-      <!-- REDES SOCIALES / CONTACTO -->
+      <!-- CONTACTO Y REDES -->
       <section class="seccion contacto scroll-animation" aria-labelledby="contacto-titulo" id="contacto">
-        <h2 id="contacto-titulo"><i class="fas fa-address-book" aria-hidden="true"></i> Redes Sociales</h2>
+        <h2 id="contacto-titulo"><i class="fas fa-address-book" aria-hidden="true"></i> <span data-i18n="contact.title">Contacto y Redes</span></h2>
+        <p class="contacto-subtitulo" data-i18n="contact.subtitle">
+          Disponible para oportunidades en desarrollo web, soporte IT y análisis de datos.
+        </p>
         <div class="redes-sociales">
-          <a href="https://www.linkedin.com/in/julian-forero-b097891b7" target="_blank" rel="noopener noreferrer" class="red-social linkedin float-element">
-            <i class="fab fa-linkedin" aria-hidden="true"></i>
+          <a href="https://wa.me/573007709585" target="_blank" rel="noopener noreferrer" class="red-social whatsapp">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="https://www.linkedin.com/in/julian-forero-b097891b7" target="_blank" rel="noopener noreferrer" class="red-social linkedin">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
             <span>LinkedIn</span>
           </a>
-          <a href="https://github.com/JULIANF55?tab=repositories" target="_blank" rel="noopener noreferrer" class="red-social github float-element">
+          <a href="https://github.com/JULIANF55?tab=repositories" target="_blank" rel="noopener noreferrer" class="red-social github">
             <i class="fab fa-github" aria-hidden="true"></i>
             <span>GitHub</span>
           </a>
-          <a href="https://www.instagram.com/julian_forero5" target="_blank" rel="noopener noreferrer" class="red-social instagram float-element">
+          <a href="https://www.instagram.com/julian_forero5" target="_blank" rel="noopener noreferrer" class="red-social instagram">
             <i class="fab fa-instagram" aria-hidden="true"></i>
             <span>Instagram</span>
           </a>
-          <a href="https://www.facebook.com/julian.forero.50" target="_blank" rel="noopener noreferrer" class="red-social facebook float-element">
-            <i class="fab fa-facebook" aria-hidden="true"></i>
+          <a href="https://www.facebook.com/julian.forero.50" target="_blank" rel="noopener noreferrer" class="red-social facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
             <span>Facebook</span>
           </a>
         </div>
       </section>
 
     </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="footer-year">2026</span> Julián David Forero Hernández · <span data-i18n="footer.location">Bogotá, Colombia</span></p>
+    </footer>
   </div>
 
   <!-- Modal para certificados -->
@@ -475,6 +665,6 @@
     <i class="fas fa-arrow-up" aria-hidden="true"></i>
   </button>
 
-  <script src="script.js?v=20261230.2" defer></script>
+  <script src="script.js?v=20261230.3" defer></script>
 </body>
 </html>
