@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', function () {
 
   // ─── VERSIÓN Y ACTUALIZACIÓN FORZADA EN TODOS LOS DISPOSITIVOS ───
-  const APP_VERSION = window.__CV_VERSION__ || '2026.12.30.1';
+  const APP_VERSION = window.__CV_VERSION__ || '2026.12.30.2';
   const VERSION_KEY = 'cv_app_version';
   const RELOAD_KEY  = 'cv_reloaded_version';
 
